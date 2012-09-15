@@ -29,11 +29,9 @@ An applet is either an internal or external module loaded into a Panel, stored a
 
 > var applet = new kiwi.model.Applet();        // Create an applet instance
 > 
-> applet.load(new kiwi.applets.Settings());    // Load a cached applet
-> 
+> applet.load(new kiwi.applets.Settings());    // Load a cached applet <br/>
 > applet.load('http://url/to/applet.js');      // External applets may be loaded at runtime by passing a url instead
 >
-> 
 > kiwi.app.panels.add(applet);                 // Optionally add the applet to the tabs to display a UI
 
 
