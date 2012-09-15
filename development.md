@@ -37,6 +37,7 @@ An applet is either an internal or external module loaded into a Panel, stored a
 
 
 **Message** `kiwi.app.message`
+
 An instance of `kiwi.view.StatusMessage`, this allows status and important warnings to be given to the user in the form of a drop down bar underneath the toolbars. You can either apply plain text or HTML to be displayed
 via `kiwi.app.message.text('Alert text')` or `kiwi.app.message.html('<i>Alert text</i>')` respectively.
 
