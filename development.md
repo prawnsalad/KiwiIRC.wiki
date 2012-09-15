@@ -25,13 +25,16 @@ Several helper objects exist that extend the Panel functionality for common purp
 
 **Applets** `kiwi.model.Applet`
 
-An applet is either an internal or external module loaded into a Panel, stored and cached at `kiwi.applets`. Built in applets include the Settings applet. Applets may or not may not include UI components.
+An applet is either an internal or external module loaded into a Panel, stored and cached at `kiwi.applets`. Built in applets include the Settings applet. Extending the `Backbone.View` object, the applet may take full use of backbone functionality. The `$el` element of this object is added into its containing Panel when/if displayed. Applets may or not may not include UI components.
 
-Creating an applet instance: `var applet = new kiwi.model.Applet()`
-
-Loading an applet into the instance: `applet.load(new kiwi.applets.Settings())`
-
-External applets may be loaded at runtime by passing a url instead: `applet.load('http://url/to/applet.js')`
+> var applet = new kiwi.model.Applet();        // Create an applet instance
+> 
+> applet.load(new kiwi.applets.Settings());    // Load a cached applet
+> 
+> applet.load('http://url/to/applet.js');      // External applets may be loaded at runtime by passing a url instead
+>
+> 
+> kiwi.app.panels.add(applet);                 // Optionally add the applet to the tabs to display a UI
 
 **Message**
 (kiwi.app.message) - purpose and how to use
