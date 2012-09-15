@@ -1,5 +1,5 @@
 ## Currently in progress - may be messy!
 
-Development notes [here](development)
+Development notes [here](wiki/development)
 
 Installation notes (coming) 
