@@ -17,7 +17,7 @@ The script loader is included within index.html along with the loading of the co
 For third party use, an API interface is created at `window.kiwi` to allow plugins to extend kiwi. This contains multiple methods to interface with specific kiwi internal objects.
 
 
-### Components
+### Command components
 **Panels** `kiwi.model.Panel`
 
 Panels are the basic containers for displaying content within the Kiwi application. They manage the tabs to access the content, the positioning of content on the window and the opening/closing of the content. Tabs for a panel are not displayed until the panel has been added into the panel collection via `kiwi.app.panels.add(my_panel)`.
