@@ -36,8 +36,19 @@ An applet is either an internal or external module loaded into a Panel, stored a
 > 
 > kiwi.app.panels.add(applet);                 // Optionally add the applet to the tabs to display a UI
 
-**Message**
-(kiwi.app.message) - purpose and how to use
+
+
+**Message** `kiwi.app.message`
+An instance of `kiwi.view.StatusMessage`, this allows status and important warnings to be given to the user in the form of a drop down bar underneath the toolbars. You can either apply plain text or HTML to be displayed
+via `kiwi.app.message.text('Alert text')` or `kiwi.app.message.html('<i>Alert text</i>')` respectively.
+
+You may pass an object as the second parameter to either of these methods to specify multiple further options. For example - the length of time message is to be displayed:
+> kiwi.app.message.text('Alert text', {timeout: 10000});
+
+Supported options are:
+* `timeout` The length of time in MS the message is to be displayed
+* `type` The classname to be added to the HTML element for custom styling
+
 
 **etc**
 mmmmmm
