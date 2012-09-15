@@ -20,17 +20,18 @@ For third party use, an API interface is created at `window.kiwi` to allow plugi
 ### Components
 **Panels** `kiwi.model.Panel`
 
-Panels are the basic containers for displaying content within the Kiwi application. They manage the tabs to access the content, the positioning of content on the window and the opening/closing of the content. Tabs for a panel are not displayed until the panel has been added into the panel collection - `kiwi.app.panels.add(my_panel)`.
+Panels are the basic containers for displaying content within the Kiwi application. They manage the tabs to access the content, the positioning of content on the window and the opening/closing of the content. Tabs for a panel are not displayed until the panel has been added into the panel collection via `kiwi.app.panels.add(my_panel)`.
 Several helper objects exist that extend the Panel functionality for common purposes.
 
 **Applets** `kiwi.model.Applet`
 
-An applet is either an internal or third party module loaded into a Panel, stored and cached at `kiwi.applets`. Built in applets include the Settings applet. Applets may or not may not include UI components.
+An applet is either an internal or external module loaded into a Panel, stored and cached at `kiwi.applets`. Built in applets include the Settings applet. Applets may or not may not include UI components.
 
 Creating an applet instance: `var applet = new kiwi.model.Applet()`
 
+Loading an applet into the instance: `applet.load(new kiwi.applets.Settings())`
 
-Third party applets may be loaded at runtime by using the `applet.load('http://url/to/applet.js')` syntax.
+External applets may be loaded at runtime by passing a url instead: `applet.load('http://url/to/applet.js')`
 
 **Message**
 (kiwi.app.message) - purpose and how to use
