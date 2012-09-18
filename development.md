@@ -12,7 +12,7 @@ To build production ready code from the development files, run: `$ node client_b
 ### Kiwi boot-up process
 Kiwi uses a simple script loader to load all javascript files asynchronously to help speed things up. Just as with the build script the order that the files are loaded are important as many have previous dependancies that must be met.
 
-The script loader is included within index.html along with the loading of the correct javascript files, ie. development or production. Development files are loaded if a `debug` value is found in the query string other kiwi.min.js will be loaded.
+The script loader is included within index.html along with the loading of the correct javascript files, ie. development or production. Development files are loaded if a `debug` value is found in the query string otherwise kiwi.min.js will be loaded.
 
 For third party use, an API interface is created at `window.kiwi` to allow plugins to extend kiwi. This contains multiple methods to interface with specific kiwi internal objects.
 
