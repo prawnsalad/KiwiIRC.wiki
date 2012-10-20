@@ -12,6 +12,7 @@ _Based on the backbone_ui branch, /server/_
 9. Static file server to be updated with new code in current server codebase
 10. Remove hardcoded socket.io resource url, get and set this from config
 11. Implement the config.max_client_conns setting
+12. Implement passing of the clients IP via the 'realname' in IRC
 
 
 ### Naming conventions (To match with the rest and previous of Kiwi codebase)
