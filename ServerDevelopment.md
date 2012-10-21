@@ -14,6 +14,7 @@ _Based on the backbone_ui branch, /server/_
 11. Implement the config.max_client_conns setting
 12. Implement passing of the clients IP via the 'realname' in IRC
 13. Change config file to standard ini file format
+14. Remove event bindings on IRC connections
 
 ### Naming conventions (To match with the rest and previous of Kiwi codebase)
 1. Filename to match the object/class name (ie. weblistener.js for WebListener)
