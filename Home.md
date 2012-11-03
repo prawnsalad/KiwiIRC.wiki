@@ -1,7 +1,11 @@
 ## Currently in progress - may be messy!
 
-Development notes [here](wiki/development)
+### Installing Kiwi IRC
+(coming)
 
-[New server implementation](wiki/ServerDevelopment)
+### Development
+[Working on Kiwi](wiki/Working-on-Kiwi)
 
-Installation notes (coming) 
+[Naming conventions](wiki/Code-naming-conventions)
+
+[Getting around the codebase](wiki/development)
