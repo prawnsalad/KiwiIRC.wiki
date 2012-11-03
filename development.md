@@ -60,5 +60,4 @@ Supported options are:
 * `type` The classname to be added to the HTML element for custom styling
 
 
-**etc**
-mmmmmm
+### To be continued..
