@@ -17,7 +17,7 @@ Building takes all the development files then concatenates and minifies them int
 
 If modifying the build script please take note of the order the scripts are processed - some scripts have previous dependancies that must be processed beforehand!
 
-To build production ready code from the development files, run: `$ node client_backbone/deb/build.js`
+To build production ready code from the development files, run: `$ node client/assets/dev/build.js`
 
 
 ### Kiwi boot-up process
