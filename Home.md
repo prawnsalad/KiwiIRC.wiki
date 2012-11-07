@@ -1,7 +1,10 @@
 ## Currently in progress - may be messy!
 
 ### Installing Kiwi IRC
-(coming)
+Getting started: Downloading and running Kiwi (Coming soon) <br>
+Enabling SSL for secure connections (Coming soon) <br>
+Kiwi config.js overview (Coming soon) <br>
+
 
 ### Development
 
