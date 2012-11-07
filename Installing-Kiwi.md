@@ -11,5 +11,3 @@
 3. Edit the configuration file as needed:
 
     `$ nano config.js`
-
-4. Open your new Kiwi instance in your browser. By default: http://localhost:7778/
