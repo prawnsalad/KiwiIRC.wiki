@@ -10,7 +10,7 @@ Kiwi config.js overview (Coming soon) <br>
 
 The current main focus for Kiwi is as follows:
 * `Client` CSS haul (responsive for mobile/tablets)
-* `Client` Overview CSS themes
+* `Client` Overview CSS theming
 * `Client` Revisit plugin system
 * `Client` Services UI
 * `Server` Tracking user states (away/typing)
