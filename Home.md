@@ -4,6 +4,19 @@
 (coming)
 
 ### Development
+
+The current main focus for Kiwi is as follows:
+* `Client` CSS haul (responsive for mobile/tablets)
+* `Client` Overview CSS themes
+* `Client` Revisit plugin system
+* `Client` Services UI
+* `Server` Tracking user states (away/typing)
+* `Server` New CAP/IRC3 standards
+* `Server` Web admin interface
+* `Server` Plugin system
+
+
+#### Want to help work on Kiwi?
 [Working on Kiwi](wiki/Working-on-Kiwi)
 
 [Naming conventions](wiki/Code-naming-conventions)
