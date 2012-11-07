@@ -3,7 +3,9 @@
 ### Installing Kiwi IRC
 [Getting started: Downloading and running Kiwi](wiki/Installing-Kiwi) <br>
 Enabling SSL for secure connections (Coming soon) <br>
-Kiwi config.js overview (Coming soon) <br>
+Kiwi config.js overview (Coming soon)
+
+[Running behind a proxy](wiki/Running-behind-a-proxy)
 
 
 ### Development
