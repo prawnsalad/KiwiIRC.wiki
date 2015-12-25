@@ -1,11 +1,11 @@
 ### Installing Kiwi IRC
-[Getting started: Downloading and running Kiwi](/docs/installing)
-[Enabling SSL for secure connections](/docs/installing#ssl)
-[Kiwi config.js overview](/docs/installing/config)
+[[Getting started: Downloading and running Kiwi|installing]]
+[[Enabling SSL for secure connections|installing#ssl]]
+[[Kiwi config.js overview|installing-config]]
 
-[Running behind a proxy](/docs/installing/proxies)
+[[Running behind a proxy|installing-proxies]]
 
 #### Want to help work on Kiwi?
-[Working on Kiwi](/docs/development/working-on-kiwi)
-[Naming conventions](/docs/development/naming-conventions)
-[Getting around the codebase](/docs/development/codebase-overview)
+[[Working on Kiwi|development-helping]]
+[[Naming conventions|development-conventions]]
+[[Getting around the codebase|development-codebase]]
