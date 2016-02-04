@@ -1,23 +1,23 @@
 #### Kiwi IRC
-* [Installing](/docs/installing)
-  * [Installing & SSL](/docs/installing)
-  * [Config](/docs/installing/config)
-  * [Reverse Proxies](/docs/installing/proxies)
-  * [User IPs on your network](/docs/installing/webirc)
+* [Installing](installing)
+  * [Installing & SSL](installing#ssl)
+  * [Config](installing-config)
+  * [Reverse Proxies](installing-proxies)
+  * [User IPs on your network](installing-webirc)
 
-* [Client](/docs/client/commands)
- * [Supported commands](/docs/client/commands)
+* [Client](client-commands)
+ * [Supported commands](client-commands)
 
-* [Theming](/docs/theming)
+* [Theming](theming)
 
-* [Scripting](/docs/scripting)
-  * [Client plugins](/docs/scripting/client_plugins)
-  * [User scripts](/docs/scripting)
-  * [Scripting API](/docs/scripting/api)
-  * [Applets](/docs/scripting/applets)
-  * [Network](/docs/scripting/network)
-  * [Control Input](/docs/scripting/control_input)
-  * [Examples](/docs/scripting/examples)
+* [Scripting](scripting)
+  * [Client plugins](scripting-client_plugins)
+  * [User scripts](scripting)
+  * [Scripting API](scripting-api)
+  * [Applets](scripting-applets)
+  * [Network](scripting-network)
+  * [Control Input](scripting-control_input)
+  * [Examples](scripting-examples)
 
 
 
@@ -25,4 +25,4 @@
 
 
 #### Misc
-* [WebIRC protocol](/docs/webirc)
+* [WebIRC protocol](webirc)
