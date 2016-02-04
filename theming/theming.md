@@ -4,6 +4,7 @@
 
 #### Bulti-in themes
 There are several themes included within Kiwi IRC to cover a wide use basis.
+
 **Relaxed**
 A modern theme suitable for general users that adapts its layout to suit the screen or widget size.
 The nick list and messages will resize themselves on small widgets or mobile screens.
