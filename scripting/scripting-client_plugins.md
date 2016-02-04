@@ -17,7 +17,7 @@ adding the URL to your plugin file name into your `config.js` file under the `co
 section. You may add as many plugins as you like - but remember that each one is more that the
 browser has to download. Too many can slow things down!
 A config example would be:
-~~~~~
+~~~~~javascript
     conf.client_plugins = [
         '/kiwi/plugins/your_plugin.html'
     ];
@@ -37,14 +37,14 @@ We will call our plugin 'auto_connect'. So lets create our empty plugin file at:
 As a quick and dirty way around auto connecting, we will simulate somebody clicking the 'Start' button
 as soon as the page has loaded. We can use simple jQuery for this, so add the following to your
 plugin code:
-~~~~~
+  ~~~~~html
     <script>
         // Event fired after all plugins are loaded and Kiwi is ready
         kiwi.events.on('loaded', function() {
             $('.server_details .start button').click();
         });
     </script>
-~~~~~
+  ~~~~~
 
 3. **Include the plugin into your client**
 Now it's time to open up your config.js file (You have copied config.example.js to config.js
