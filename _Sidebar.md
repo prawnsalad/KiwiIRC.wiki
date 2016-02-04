@@ -1,6 +1,6 @@
 #### Kiwi IRC
 * [Installing](installing)
-  * [Installing & SSL](installing#ssl)
+  * [Installing & SSL](installing#user-content-enabling-ssl)
   * [Config](installing-config)
   * [Reverse Proxies](installing-proxies)
   * [User IPs on your network](installing-webirc)
